@@ -1,2 +1,2 @@
 # Hi there, I'm Julian! 👋
-A guy who loves coding.
+A guy who loves building things.
